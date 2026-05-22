@@ -1,0 +1,433 @@
+<!doctype html>
+<html lang="es" class="h-full">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <title>Alfabetización</title>
+
+  <script src="https://cdn.tailwindcss.com/3.4.17"></script>
+  <script src="https://cdn.jsdelivr.net/npm/lucide@0.263.0/dist/umd/lucide.min.js"></script>
+
+  <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+
+  <style>
+    *{
+      font-family:'Outfit',sans-serif;
+      box-sizing:border-box;
+    }
+
+    body{
+      margin:0;
+    }
+
+    @keyframes fadeUp{
+      from{
+        opacity:0;
+        transform:translateY(30px);
+      }
+      to{
+        opacity:1;
+        transform:translateY(0);
+      }
+    }
+
+    @keyframes float{
+      0%,100%{
+        transform:translateY(0);
+      }
+      50%{
+        transform:translateY(-10px);
+      }
+    }
+
+    .fade-up{
+      animation:fadeUp .8s ease forwards;
+      opacity:0;
+    }
+
+    .fade-up-1{
+      animation-delay:.1s;
+    }
+
+    .fade-up-2{
+      animation-delay:.2s;
+    }
+
+    .fade-up-3{
+      animation-delay:.3s;
+    }
+
+    .fade-up-4{
+      animation-delay:.4s;
+    }
+
+    .float-anim{
+      animation:float 3s ease-in-out infinite;
+    }
+
+    .glass{
+      background:rgba(255,255,255,.10);
+      backdrop-filter:blur(12px);
+      border:1px solid rgba(255,255,255,.20);
+    }
+
+    .card-hover{
+      transition:transform .3s, box-shadow .3s;
+    }
+
+    .card-hover:hover{
+      transform:translateY(-8px);
+      box-shadow:0 20px 40px rgba(0,0,0,.2);
+    }
+  </style>
+</head>
+
+<body class="h-full">
+
+<div class="w-full min-h-screen overflow-auto bg-gradient-to-br from-pink-600 via-purple-700 to-blue-800 text-white">
+
+  <!-- HEADER -->
+  <div class="flex gap-4 mb-6">
+
+            <img
+            src="https://siia.conalepmex.edu.mx/siia/assets/img/Plecas_Escudo.png?hl=es-US"
+            width="400" alt="https://siia.conalepmex.edu.mx/siia/assets/img/Plecas_Escudo.png?hl=es-US" class="centrada">
+
+<style>
+.centrada{
+  display: block;
+  margin: 0 auto;
+}
+</style>
+
+        
+            </div>
+
+  <header class="flex flex-col items-center pt-8 pb-4 px-4 fade-up">
+
+    <div class="flex items-center gap-6 mb-3">
+
+      <div class="w-16 h-16 md:w-20 md:h-20 rounded-full bg-white/20 backdrop-blur-sm flex items-center justify-center border border-white/30">
+        <span class="text-xs md:text-sm font-bold text-center leading-tight">
+          CONALEP 236
+        </span>
+      </div>
+
+      <div class="w-20 h-16 md:w-20 md:h-20 rounded-full bg-white/20 backdrop-blur-sm flex items-center justify-center border border-white/30">
+        <span class="text-xs md:text-sm font-bold text-center leading-tight">
+          EDOMEX
+        </span>
+      </div>
+
+    </div>
+
+    <p class="text-white/80 text-sm md:text-base tracking-widest uppercase">
+      Ixtapaluca, EDOMEX
+    </p>
+
+  </header>
+
+  <!-- HERO -->
+  <section class="text-center px-4 py-12 md:py-20 fade-up fade-up-1">
+
+    <h1 class="text-5xl md:text-7xl lg:text-8xl font-black tracking-tight mb-4 bg-clip-text text-transparent bg-gradient-to-r from-pink-200 via-white to-blue-200">
+      Alfabetización
+    </h1>
+
+    <p class="text-lg md:text-2xl text-white/80 font-light">
+      El poder de leer y escribir
+    </p>
+
+    <div class="mt-8 float-anim">
+      <i data-lucide="book-open" class="w-12 h-12 mx-auto text-pink-200/60"></i>
+    </div>
+
+  </section>
+
+  <!-- MISIÓN Y VISIÓN -->
+  <section class="max-w-6xl mx-auto px-4 py-12 fade-up fade-up-2">
+
+    <div class="grid grid-cols-1 md:grid-cols-2 gap-8">
+
+      <!-- MISIÓN -->
+      <div class="glass rounded-3xl p-8 md:p-10 card-hover">
+
+        <h2 class="text-2xl md:text-3xl font-bold mb-5 flex items-center gap-3">
+          <i data-lucide="target" class="w-7 h-7 text-pink-300"></i>
+          MISIÓN
+        </h2>
+
+        <p class="text-white/80 text-base leading-relaxed">
+          En este proyecto presentamos la importancia de la alfabetización y los
+          problemas actuales que representa llevar una alfabetización laica e
+          igualitaria en varios estados del país.
+          <br><br>
+
+          También buscamos promover el acceso a la alfabetización de manera
+          inclusiva, innovadora y accesible, brindando herramientas educativas
+          y recursos digitales que permitan a niños, jóvenes y adultos desarrollar
+          habilidades de lectura, escritura y aprendizaje, fomentando el
+          conocimiento, la igualdad de oportunidades y el crecimiento personal.
+        </p>
+
+      </div>
+
+      <!-- VISIÓN -->
+      <div class="glass rounded-3xl p-8 md:p-10 card-hover">
+
+        <h2 class="text-2xl md:text-3xl font-bold mb-5 flex items-center gap-3">
+          <i data-lucide="eye" class="w-7 h-7 text-blue-300"></i>
+          VISIÓN
+        </h2>
+
+        <p class="text-white/80 text-base leading-relaxed">
+          Nuestra visión es que este proyecto llegue a más fronteras,
+          compartiendo y expandiendo la alfabetización a zonas donde este
+          recurso educativo es limitado.
+          <br><br>
+
+          Queremos avanzar y llegar a lugares donde el acceso sea más difícil,
+          utilizando la tecnología para acercar oportunidades de aprendizaje
+          a quienes más lo necesitan.
+          <br><br>
+
+          Nuestro objetivo es ayudar a que más personas tengan la oportunidad
+          de aprender, crecer y mejorar su futuro a través de la educación.
+        </p>
+
+      </div>
+
+    </div>
+
+  </section>
+
+  <!-- ¿QUÉ ES? -->
+  <section class="max-w-4xl mx-auto px-4 py-12 fade-up fade-up-2">
+
+    <div class="glass rounded-3xl p-8 md:p-12">
+
+      <h2 class="text-2xl md:text-3xl font-bold mb-4 flex items-center gap-3">
+        <i data-lucide="help-circle" class="w-7 h-7 text-pink-300"></i>
+        ¿Qué es la alfabetización?
+      </h2>
+
+      <p class="text-white/80 text-base md:text-lg leading-relaxed">
+        La alfabetización es la capacidad de leer, escribir, comprender y utilizar
+        la información de forma efectiva. Es un derecho fundamental que permite
+        a las personas participar plenamente en la sociedad, acceder al conocimiento
+        y transformar sus vidas.
+      </p>
+
+    </div>
+
+  </section>
+
+  <!-- TIPOS -->
+  <section class="max-w-5xl mx-auto px-4 py-12 fade-up fade-up-3">
+
+    <h2 class="text-2xl md:text-3xl font-bold text-center mb-10 flex items-center justify-center gap-3">
+      <i data-lucide="layers" class="w-7 h-7 text-blue-300"></i>
+      Tipos de alfabetización
+    </h2>
+
+    <div class="grid grid-cols-1 md:grid-cols-3 gap-6">
+
+      <div class="glass rounded-2xl p-6 card-hover">
+
+        <div class="w-12 h-12 rounded-xl bg-gradient-to-br from-pink-400 to-pink-600 flex items-center justify-center mb-4">
+          <i data-lucide="book" class="w-6 h-6"></i>
+        </div>
+
+        <h3 class="text-xl font-semibold mb-2">
+          Tradicional
+        </h3>
+
+        <p class="text-white/70 text-sm">
+          Lectura y escritura convencional. La base fundamental para el aprendizaje.
+        </p>
+
+      </div>
+
+      <div class="glass rounded-2xl p-6 card-hover">
+
+        <div class="w-12 h-12 rounded-xl bg-gradient-to-br from-purple-400 to-purple-600 flex items-center justify-center mb-4">
+          <i data-lucide="monitor" class="w-6 h-6"></i>
+        </div>
+
+        <h3 class="text-xl font-semibold mb-2">
+          Digital
+        </h3>
+
+        <p class="text-white/70 text-sm">
+          Uso efectivo de tecnologías digitales y herramientas computacionales.
+        </p>
+
+      </div>
+
+      <div class="glass rounded-2xl p-6 card-hover">
+
+        <div class="w-12 h-12 rounded-xl bg-gradient-to-br from-blue-400 to-blue-600 flex items-center justify-center mb-4">
+          <i data-lucide="search" class="w-6 h-6"></i>
+        </div>
+
+        <h3 class="text-xl font-semibold mb-2">
+          Informacional
+        </h3>
+
+        <p class="text-white/70 text-sm">
+          Capacidad de buscar y utilizar información de manera crítica.
+        </p>
+
+      </div>
+
+    </div>
+
+  </section>
+
+  <!-- HISTORIA -->
+  <section class="max-w-4xl mx-auto px-4 py-12 fade-up fade-up-4">
+
+    <div class="glass rounded-3xl p-8 md:p-12">
+
+      <h2 class="text-2xl md:text-3xl font-bold mb-4 flex items-center gap-3">
+        <i data-lucide="clock" class="w-7 h-7 text-purple-300"></i>
+        Historia de la alfabetización
+      </h2>
+
+      <p class="text-white/80 text-base md:text-lg leading-relaxed">
+        Desde la invención de la escritura en Mesopotamia hace más de 5,000 años,
+        la alfabetización ha sido motor de progreso y desarrollo social.
+      </p>
+
+    </div>
+
+  </section>
+
+  <!-- NUESTRA APP -->
+  <section class="max-w-5xl mx-auto px-4 py-20">
+
+    <div class="text-center mb-14">
+
+      <span class="text-xs tracking-[0.4em] text-purple-400/70 uppercase">
+        04 — Tecnología
+      </span>
+
+      <h2 class="text-4xl md:text-5xl font-bold mt-3">
+        Nuestra App
+      </h2>
+
+    </div>
+
+    <div class="glass rounded-3xl p-8 md:p-12">
+
+      <div class="grid md:grid-cols-2 gap-10 items-center">
+
+        <div>
+
+          <h3 class="text-2xl font-bold text-purple-100 mb-4">
+            AlfaLearn
+          </h3>
+
+          <p class="text-purple-200/70 leading-relaxed mb-6">
+            Una aplicación interactiva diseñada para hacer el aprendizaje
+            accesible y divertido.
+          </p>
+
+          <a href="https://alfalearn-cona.netlify.app/"
+             target="_blank"
+             class="inline-flex items-center gap-3 px-7 py-4 rounded-2xl bg-gradient-to-r from-pink-500 via-purple-500 to-blue-500 text-white font-semibold">
+
+            <i data-lucide="external-link" class="w-5 h-5"></i>
+            Visitar aplicación
+
+          </a>
+
+        </div>
+
+        <div class="flex justify-center">
+
+          <div class="w-52 h-96 rounded-[2.5rem] border-2 border-purple-400/20 bg-gradient-to-b from-purple-900/40 to-blue-900/30 p-3 relative">
+
+            <div class="absolute top-3 left-1/2 -translate-x-1/2 w-20 h-5 bg-black/40 rounded-full"></div>
+
+            <div class="w-full h-full rounded-[2rem] bg-gradient-to-b from-purple-950/80 to-blue-950/60 flex flex-col items-center justify-center gap-4 p-5 text-center">
+
+              <div class="w-14 h-14 rounded-2xl bg-gradient-to-br from-pink-500 to-purple-600 flex items-center justify-center">
+                <i data-lucide="book-open" class="w-7 h-7 text-white"></i>
+              </div>
+
+              <span class="font-bold text-lg text-white/90">
+                AlfaLearn
+              </span>
+
+              <span class="text-[10px] text-purple-300/60">
+                Aprende a tu ritmo
+              </span>
+
+            </div>
+
+          </div>
+
+        </div>
+
+      </div>
+
+    </div>
+
+  </section>
+
+  <!-- INTEGRANTES -->
+  <section class="max-w-4xl mx-auto px-4 py-12 pb-20">
+
+    <h2 class="text-2xl md:text-3xl font-bold text-center mb-10 flex items-center justify-center gap-3">
+      <i data-lucide="users" class="w-7 h-7 text-blue-300"></i>
+      Integrantes
+    </h2>
+
+    <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-4">
+
+      <div class="glass rounded-xl p-5 text-center card-hover">
+        <p class="font-medium">Guzmán Paez Rodolfo</p>
+      </div>
+
+      <div class="glass rounded-xl p-5 text-center card-hover">
+        <p class="font-medium">Hernández Casango Cristian de Jesús</p>
+      </div>
+
+      <div class="glass rounded-xl p-5 text-center card-hover">
+        <p class="font-medium">Hernández Cortés Josué Alejandro</p>
+      </div>
+
+      <div class="glass rounded-xl p-5 text-center card-hover">
+        <p class="font-medium">Martínez Feliciano María Guadalupe</p>
+      </div>
+
+      <div class="glass rounded-xl p-5 text-center card-hover">
+        <p class="font-medium">Martínez Méndez Sophia Denise</p>
+      </div>
+
+    </div>
+
+  </section>
+<!-- Barra inferior -->
+<!-- Barra inferior -->
+<div class="bottom-bar">
+  <a href="#" class="nav-item">
+    <i class="fas fa-home"></i>
+    <span>        CONALEP Ixtapaluca 236 
+    </span></span>
+  </a>
+<div class="bottom-bar">
+  <a href="#" class="nav-item">
+    <i class="fas fa-users"></i>
+    
+    <span>    Av. Vicente Guerrero No. 2, Colonia Ayotla, C.P. 56560, en Ixtapaluca, Estado de México</span>
+  </a>
+</div>
+<script>
+  lucide.createIcons();
+</script>
+
+</body>
+</html>
